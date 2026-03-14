@@ -1,0 +1,23 @@
+[2026-03-12T22:15:14.038+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-12T22:15:14.124+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: mysql_to_postgres.Connect.Connect_to_postgres-sink-order_items manual__2026-03-12T22:14:08.039399+00:00 [queued]>
+[2026-03-12T22:15:14.146+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: mysql_to_postgres.Connect.Connect_to_postgres-sink-order_items manual__2026-03-12T22:14:08.039399+00:00 [queued]>
+[2026-03-12T22:15:14.153+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-03-12T22:15:14.241+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): Connect.Connect_to_postgres-sink-order_items> on 2026-03-12 22:14:08.039399+00:00
+[2026-03-12T22:15:14.266+0000] {standard_task_runner.py:63} INFO - Started process 2108 to run task
+[2026-03-12T22:15:14.281+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'mysql_to_postgres', 'Connect.Connect_to_postgres-sink-order_items', 'manual__2026-03-12T22:14:08.039399+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/Olist_DAG.py', '--cfg-path', '/tmp/tmphncijza0']
+[2026-03-12T22:15:14.295+0000] {standard_task_runner.py:91} INFO - Job 10: Subtask Connect.Connect_to_postgres-sink-order_items
+[2026-03-12T22:15:14.476+0000] {task_command.py:426} INFO - Running <TaskInstance: mysql_to_postgres.Connect.Connect_to_postgres-sink-order_items manual__2026-03-12T22:14:08.039399+00:00 [running]> on host c5aab9e43df6
+[2026-03-12T22:15:14.788+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='mysql_to_postgres' AIRFLOW_CTX_TASK_ID='Connect.Connect_to_postgres-sink-order_items' AIRFLOW_CTX_EXECUTION_DATE='2026-03-12T22:14:08.039399+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-12T22:14:08.039399+00:00'
+[2026-03-12T22:15:14.813+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-12T22:15:14.828+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-12T22:15:14.836+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'curl -X POST http://host.docker.internal:8083/connectors  -H "Content-Type: application/json"  -d @/opt/***/connectors/postgres-sink-order_items.json']
+[2026-03-12T22:15:14.932+0000] {subprocess.py:86} INFO - Output:
+[2026-03-12T22:15:14.957+0000] {subprocess.py:93} INFO -   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+[2026-03-12T22:15:14.969+0000] {subprocess.py:93} INFO -                                  Dload  Upload   Total   Spent    Left  Speed
+[2026-03-12T22:15:15.597+0000] {subprocess.py:93} INFO -   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   557    0     0  100   557      0   2389 --:--:-- --:--:-- --:--:--  2390100  1102  100   545  100   557    849    868 --:--:-- --:--:-- --:--:--  1716
+[2026-03-12T22:15:15.599+0000] {subprocess.py:93} INFO - {"name":"postgres-sink-order_items","config":{"connector.class":"io.debezium.connector.jdbc.JdbcSinkConnector","tasks.max":"1","topics":"mysql.olist.order_items","connection.url":"jdbc:postgresql://de_psql:5432/postgres","connection.username":"admin","connection.password":"admin","insert.mode":"upsert","delete.enabled":"true","primary.key.mode":"record_key","primary.key.fields":"order_id,order_item_id","schema.evolution":"basic","collection.name.format":"staging.stg_order_items","name":"postgres-sink-order_items"},"tasks":[],"type":"sink"}
+[2026-03-12T22:15:15.601+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-12T22:15:15.606+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-12T22:15:15.676+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=mysql_to_postgres, task_id=Connect.Connect_to_postgres-sink-order_items, run_id=manual__2026-03-12T22:14:08.039399+00:00, execution_date=20260312T221408, start_date=20260312T221514, end_date=20260312T221515
+[2026-03-12T22:15:15.759+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-03-12T22:15:15.800+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

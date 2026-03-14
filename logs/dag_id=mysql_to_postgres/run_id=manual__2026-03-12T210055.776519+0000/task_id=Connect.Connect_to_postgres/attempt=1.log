@@ -1,0 +1,24 @@
+[2026-03-12T21:01:57.921+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-12T21:01:57.961+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: mysql_to_postgres.Connect.Connect_to_postgres manual__2026-03-12T21:00:55.776519+00:00 [queued]>
+[2026-03-12T21:01:57.973+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: mysql_to_postgres.Connect.Connect_to_postgres manual__2026-03-12T21:00:55.776519+00:00 [queued]>
+[2026-03-12T21:01:57.974+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-03-12T21:01:57.992+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): Connect.Connect_to_postgres> on 2026-03-12 21:00:55.776519+00:00
+[2026-03-12T21:01:58.000+0000] {standard_task_runner.py:63} INFO - Started process 5353 to run task
+[2026-03-12T21:01:58.008+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'mysql_to_postgres', 'Connect.Connect_to_postgres', 'manual__2026-03-12T21:00:55.776519+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/Olist_DAG.py', '--cfg-path', '/tmp/tmp5dt_gljq']
+[2026-03-12T21:01:58.011+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask Connect.Connect_to_postgres
+[2026-03-12T21:01:58.108+0000] {task_command.py:426} INFO - Running <TaskInstance: mysql_to_postgres.Connect.Connect_to_postgres manual__2026-03-12T21:00:55.776519+00:00 [running]> on host 0c25d539217d
+[2026-03-12T21:01:58.214+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='mysql_to_postgres' AIRFLOW_CTX_TASK_ID='Connect.Connect_to_postgres' AIRFLOW_CTX_EXECUTION_DATE='2026-03-12T21:00:55.776519+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-12T21:00:55.776519+00:00'
+[2026-03-12T21:01:58.218+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-12T21:01:58.220+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-12T21:01:58.222+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'curl -X POST http://host.docker.internal:8083/connectors  -H "Content-Type: application/json"  -d @/opt/***/connectors/postgres-sink.json']
+[2026-03-12T21:01:58.236+0000] {subprocess.py:86} INFO - Output:
+[2026-03-12T21:01:58.257+0000] {subprocess.py:93} INFO -   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+[2026-03-12T21:01:58.260+0000] {subprocess.py:93} INFO -                                  Dload  Upload   Total   Spent    Left  Speed
+[2026-03-12T21:01:58.315+0000] {subprocess.py:93} INFO -   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  4969  100   286  100  4683   4892  80112 --:--:-- --:--:-- --:--:-- 85672
+[2026-03-12T21:01:58.317+0000] {subprocess.py:93} INFO - {"error_code":500,"message":"Cannot deserialize value of type `org.apache.kafka.connect.runtime.rest.entities.CreateConnectorRequest` from Array value (token `JsonToken.START_ARRAY`)\n at [Source: REDACTED (`StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION` disabled); line: 1, column: 1]"}
+[2026-03-12T21:01:58.322+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-12T21:01:58.325+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-12T21:01:58.381+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=mysql_to_postgres, task_id=Connect.Connect_to_postgres, run_id=manual__2026-03-12T21:00:55.776519+00:00, execution_date=20260312T210055, start_date=20260312T210157, end_date=20260312T210158
+[2026-03-12T21:01:58.427+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-03-12T21:01:58.447+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-12T21:01:58.451+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

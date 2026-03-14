@@ -1,0 +1,27 @@
+[0m03:05:19.245615 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023851BBF0A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000238548921A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023854891FC0>]}
+
+
+============================== 03:05:19.251586 | a7ca0132-a161-4e2a-9df2-aa51d019c926 ==============================
+[0m03:05:19.251586 [info ] [MainThread]: Running with dbt=1.7.19
+[0m03:05:19.252587 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\Minh Dat\\.dbt', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt init Olist', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m03:05:19.256587 [debug] [MainThread]: Starter project path: C:\Users\Minh Dat\AppData\Local\Programs\Python\Python310\lib\site-packages\dbt\include\starter_project
+[0m03:05:19.314098 [info ] [MainThread]: 
+Your new dbt project "Olist" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m03:05:19.315097 [info ] [MainThread]: Setting up your profile.
+[0m03:05:23.221681 [debug] [MainThread]: Command `dbt init` succeeded at 03:05:23.221681 after 4.07 seconds
+[0m03:05:23.222679 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023851BBF0A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023854892110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023854892170>]}
+[0m03:05:23.222679 [debug] [MainThread]: Flushing usage events

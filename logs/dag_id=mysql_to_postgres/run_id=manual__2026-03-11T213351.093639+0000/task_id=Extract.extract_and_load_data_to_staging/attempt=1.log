@@ -1,0 +1,63 @@
+[2026-03-11T21:33:52.453+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-11T21:33:52.488+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: mysql_to_postgres.Extract.extract_and_load_data_to_staging manual__2026-03-11T21:33:51.093639+00:00 [queued]>
+[2026-03-11T21:33:52.499+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: mysql_to_postgres.Extract.extract_and_load_data_to_staging manual__2026-03-11T21:33:51.093639+00:00 [queued]>
+[2026-03-11T21:33:52.499+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-03-11T21:33:52.518+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): Extract.extract_and_load_data_to_staging> on 2026-03-11 21:33:51.093639+00:00
+[2026-03-11T21:33:52.523+0000] {standard_task_runner.py:63} INFO - Started process 2358 to run task
+[2026-03-11T21:33:52.531+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'mysql_to_postgres', 'Extract.extract_and_load_data_to_staging', 'manual__2026-03-11T21:33:51.093639+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/Olist_DAG.py', '--cfg-path', '/tmp/tmpgaisby_c']
+[2026-03-11T21:33:52.534+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask Extract.extract_and_load_data_to_staging
+[2026-03-11T21:33:52.609+0000] {task_command.py:426} INFO - Running <TaskInstance: mysql_to_postgres.Extract.extract_and_load_data_to_staging manual__2026-03-11T21:33:51.093639+00:00 [running]> on host 187601f48187
+[2026-03-11T21:33:52.721+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='mysql_to_postgres' AIRFLOW_CTX_TASK_ID='Extract.extract_and_load_data_to_staging' AIRFLOW_CTX_EXECUTION_DATE='2026-03-11T21:33:51.093639+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-11T21:33:51.093639+00:00'
+[2026-03-11T21:33:52.722+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-11T21:33:52.748+0000] {base.py:84} INFO - Using connection ID 'mysql' for task execution.
+[2026-03-11T21:33:53.275+0000] {base.py:84} INFO - Using connection ID 'mysql' for task execution.
+[2026-03-11T21:33:53.293+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.10/site-packages/***/providers/common/sql/hooks/sql.py:263 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2026-03-11T21:33:53.306+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:33:53.315+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:33:53.448+0000] {logging_mixin.py:188} INFO - Đã trích xuất và lưu bảng product_category_name_translation từ Mysql vào Postgressql public
+[2026-03-11T21:33:53.456+0000] {base.py:84} INFO - Using connection ID 'mysql' for task execution.
+[2026-03-11T21:33:53.468+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.10/site-packages/***/providers/common/sql/hooks/sql.py:263 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2026-03-11T21:33:54.602+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:33:54.610+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:33:57.276+0000] {logging_mixin.py:188} INFO - Đã trích xuất và lưu bảng customers từ Mysql vào Postgressql public
+[2026-03-11T21:33:57.285+0000] {base.py:84} INFO - Using connection ID 'mysql' for task execution.
+[2026-03-11T21:33:57.303+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.10/site-packages/***/providers/common/sql/hooks/sql.py:263 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2026-03-11T21:33:57.354+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:33:57.361+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:33:57.542+0000] {logging_mixin.py:188} INFO - Đã trích xuất và lưu bảng sellers từ Mysql vào Postgressql public
+[2026-03-11T21:33:57.549+0000] {base.py:84} INFO - Using connection ID 'mysql' for task execution.
+[2026-03-11T21:33:57.562+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.10/site-packages/***/providers/common/sql/hooks/sql.py:263 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2026-03-11T21:33:57.900+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:33:57.908+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:33:59.541+0000] {logging_mixin.py:188} INFO - Đã trích xuất và lưu bảng products từ Mysql vào Postgressql public
+[2026-03-11T21:33:59.549+0000] {base.py:84} INFO - Using connection ID 'mysql' for task execution.
+[2026-03-11T21:33:59.562+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.10/site-packages/***/providers/common/sql/hooks/sql.py:263 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2026-03-11T21:34:01.755+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:34:01.762+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:34:07.146+0000] {logging_mixin.py:188} INFO - Đã trích xuất và lưu bảng orders từ Mysql vào Postgressql public
+[2026-03-11T21:34:07.154+0000] {base.py:84} INFO - Using connection ID 'mysql' for task execution.
+[2026-03-11T21:34:07.165+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.10/site-packages/***/providers/common/sql/hooks/sql.py:263 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2026-03-11T21:34:09.005+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:34:09.013+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:34:14.155+0000] {logging_mixin.py:188} INFO - Đã trích xuất và lưu bảng order_items từ Mysql vào Postgressql public
+[2026-03-11T21:34:14.164+0000] {base.py:84} INFO - Using connection ID 'mysql' for task execution.
+[2026-03-11T21:34:14.178+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.10/site-packages/***/providers/common/sql/hooks/sql.py:263 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2026-03-11T21:34:15.182+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:34:15.195+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:34:15.715+0000] {logging_mixin.py:188} INFO - Đã trích xuất và lưu bảng payments từ Mysql vào Postgressql public
+[2026-03-11T21:34:15.723+0000] {base.py:84} INFO - Using connection ID 'mysql' for task execution.
+[2026-03-11T21:34:15.735+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.10/site-packages/***/providers/common/sql/hooks/sql.py:263 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2026-03-11T21:34:17.657+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:34:17.664+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:34:21.468+0000] {logging_mixin.py:188} INFO - Đã trích xuất và lưu bảng order_reviews từ Mysql vào Postgressql public
+[2026-03-11T21:34:21.475+0000] {base.py:84} INFO - Using connection ID 'mysql' for task execution.
+[2026-03-11T21:34:21.486+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.10/site-packages/***/providers/common/sql/hooks/sql.py:263 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2026-03-11T21:34:28.099+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:34:28.106+0000] {base.py:84} INFO - Using connection ID 'de_psql' for task execution.
+[2026-03-11T21:34:53.564+0000] {logging_mixin.py:188} INFO - Đã trích xuất và lưu bảng geolocation từ Mysql vào Postgressql public
+[2026-03-11T21:34:53.643+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-03-11T21:34:53.644+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-11T21:34:53.656+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=mysql_to_postgres, task_id=Extract.extract_and_load_data_to_staging, run_id=manual__2026-03-11T21:33:51.093639+00:00, execution_date=20260311T213351, start_date=20260311T213352, end_date=20260311T213453
+[2026-03-11T21:34:53.724+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-03-11T21:34:53.748+0000] {taskinstance.py:3503} INFO - 2 downstream tasks scheduled from follow-on schedule check
+[2026-03-11T21:34:53.751+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

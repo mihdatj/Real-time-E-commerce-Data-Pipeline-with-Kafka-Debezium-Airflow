@@ -1,0 +1,187 @@
+[{
+  "name": "postgres-sink-customers",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.customers",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "upsert",
+    "delete.enabled": "true",
+    "primary.key.mode": "record_key",
+    "primary.key.fields": "customer_id",
+
+    "schema.evolution": "basic",
+    "collection.name.format": "staging.stg_customers"
+  }
+},
+{
+  "name": "postgres-sink-order_items",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.order_items",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "upsert",
+    "delete.enabled": "true",
+    "primary.key.mode": "record_key",
+    "primary.key.fields": "order_id,order_item_id",
+    
+    "schema.evolution": "basic",
+    "collection.name.format": "staging.stg_order_items"
+  }
+},
+{
+  "name": "postgres-sink-orders",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.orders",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "upsert",
+    "delete.enabled": "true",
+    "primary.key.mode": "record_key",
+    "primary.key.fields":"order_id",
+
+    "schema.evolution": "basic",
+    "collection.name.format": "staging.stg_orders"
+  }
+},
+{
+  "name": "postgres-sink-product_category_name_translation",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.product_category_name_translation",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "upsert",
+    "delete.enabled": "true",
+    "primary.key.mode": "record_key",
+    "primary.key.fields":"product_category_name",
+
+    "schema.evolution": "basic",
+    "collection.name.format": "staging.stg_product_category_name_translation"
+  }
+},
+{
+  "name": "postgres-sink-products",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.products",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "upsert",
+    "delete.enabled": "true",
+    "primary.key.mode": "record_key",
+    "primary.key.fields":"product_id",
+
+    "schema.evolution": "basic",
+    "collection.name.format": "staging.stg_products"
+  }
+},
+{
+  "name": "postgres-sink-sellers",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.sellers",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "upsert",
+    "delete.enabled": "true",
+    "primary.key.mode": "record_key",
+    "primary.key.fields":"seller_id",
+
+    "schema.evolution": "basic",
+    "collection.name.format": "staging.stg_sellers"
+  }
+},
+{
+  "name": "postgres-sink-geolocation",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.geolocation",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "insert",
+    "delete.enabled": "true",
+    "primary.key.mode": "none",
+    
+    "schema.evolution": "basic",
+    "collection.name.format": "staging.stg_geolocation"
+  }
+},
+{
+  "name": "postgres-sink-payments",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.payments",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "insert",
+    "delete.enabled": "true",
+    "primary.key.mode": "none",
+    
+    "schema.evolution": "basic",
+    "collection.name.format": "staging.stg_payments"
+  }
+},
+{
+  "name": "postgres-sink-order_reviews",
+  "config": {
+    "connector.class": "io.debezium.connector.jdbc.JdbcSinkConnector",
+    "tasks.max": "1",
+
+    "topics": "mysql.olist.order_reviews",
+
+    "connection.url": "jdbc:postgresql://de_psql:5432/postgres",
+    "connection.username": "admin",
+    "connection.password": "admin",
+
+    "insert.mode": "insert",
+    "delete.enabled": "true",
+    "primary.key.mode": "none",
+    
+    "schema.evolution": "basic",
+    "collection.name.format": "staging.stg_order_reviews"
+  }
+}
+]

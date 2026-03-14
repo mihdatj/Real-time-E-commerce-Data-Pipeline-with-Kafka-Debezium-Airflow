@@ -1,0 +1,24 @@
+[2026-03-12T18:38:06.026+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-12T18:38:06.055+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: mysql_to_postgres.Connect.Connect_to_mysql manual__2026-03-12T18:37:01.229331+00:00 [queued]>
+[2026-03-12T18:38:06.064+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: mysql_to_postgres.Connect.Connect_to_mysql manual__2026-03-12T18:37:01.229331+00:00 [queued]>
+[2026-03-12T18:38:06.064+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-03-12T18:38:06.081+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): Connect.Connect_to_mysql> on 2026-03-12 18:37:01.229331+00:00
+[2026-03-12T18:38:06.087+0000] {standard_task_runner.py:63} INFO - Started process 7796 to run task
+[2026-03-12T18:38:06.091+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'mysql_to_postgres', 'Connect.Connect_to_mysql', 'manual__2026-03-12T18:37:01.229331+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/Olist_DAG.py', '--cfg-path', '/tmp/tmpca_rcd4t']
+[2026-03-12T18:38:06.095+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask Connect.Connect_to_mysql
+[2026-03-12T18:38:06.152+0000] {task_command.py:426} INFO - Running <TaskInstance: mysql_to_postgres.Connect.Connect_to_mysql manual__2026-03-12T18:37:01.229331+00:00 [running]> on host cc120051456a
+[2026-03-12T18:38:06.234+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='mysql_to_postgres' AIRFLOW_CTX_TASK_ID='Connect.Connect_to_mysql' AIRFLOW_CTX_EXECUTION_DATE='2026-03-12T18:37:01.229331+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-12T18:37:01.229331+00:00'
+[2026-03-12T18:38:06.236+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-12T18:38:06.238+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-12T18:38:06.240+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'curl -X POST http://host.docker.internal:8083/connectors  -H "Content-Type: application/json"  -d @/opt/***/connectors/mysql-source.json']
+[2026-03-12T18:38:06.252+0000] {subprocess.py:86} INFO - Output:
+[2026-03-12T18:38:06.268+0000] {subprocess.py:93} INFO -   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+[2026-03-12T18:38:06.269+0000] {subprocess.py:93} INFO -                                  Dload  Upload   Total   Spent    Left  Speed
+[2026-03-12T18:38:06.848+0000] {subprocess.py:93} INFO -   0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   532    0     0  100   532      0   2622 --:--:-- --:--:-- --:--:--  2620100  1045  100   513  100   532    891    924 --:--:-- --:--:-- --:--:--  1814
+[2026-03-12T18:38:06.849+0000] {subprocess.py:93} INFO - {"name":"mysql-source","config":{"connector.class":"io.debezium.connector.mysql.MySqlConnector","tasks.max":"1","database.hostname":"mysql","database.port":"3306","database.user":"root","database.password":"root123","database.server.id":"184054","database.server.name":"mysql-server","database.include.list":"olist","topic.prefix":"mysql","schema.history.internal.kafka.bootstrap.servers":"kafka:9092","schema.history.internal.kafka.topic":"schema-changes.olist","name":"mysql-source"},"tasks":[],"type":"source"}
+[2026-03-12T18:38:06.849+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-12T18:38:06.852+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-12T18:38:06.917+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=mysql_to_postgres, task_id=Connect.Connect_to_mysql, run_id=manual__2026-03-12T18:37:01.229331+00:00, execution_date=20260312T183701, start_date=20260312T183806, end_date=20260312T183806
+[2026-03-12T18:38:06.958+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-03-12T18:38:06.998+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-12T18:38:07.024+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
